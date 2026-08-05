@@ -1,3 +1,4 @@
+Título: Extrayendo métricas clave con SQL
 
 SELECT
     Month (fecha_venta) AS mes,
